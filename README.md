@@ -92,7 +92,8 @@ Criwe est un lecteur de musique léger et moderne pour Linux. Il propose une int
 
 | Home | Music Player |
 |---|---|
-| ![](https://github.com/linux-krd/Criwe/blob/main/Screenshot%20From%202026-11-23%2015-32-23.png) | ![](https://github.com/linux-krd/Criwe/blob/main/Screenshot%20From%202026-11-23%2015-30-46.png) |
+|![](https://github.com/linux-krd/Criwe/blob/main/Screenshot%20From%202026-12-01%2001-51-44.png)|![](https://github.com/linux-krd/Criwe/blob/main/Screenshot%20From%202026-12-01%2001-53-30.png)|
+|![](https://github.com/linux-krd/Criwe/blob/main/Screenshot%20From%202026-12-01%2001-56-57.png)|![](https://github.com/linux-krd/Criwe/blob/main/Screenshot%20From%202026-12-03%2003-37-02.png)|
 
 ---
 
