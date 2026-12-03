@@ -1,5 +1,7 @@
 <div align="center">
-
+<p align="center">
+  <img src="logo.png" alt="کورد لینوکس (قەزوان)" width="320">
+</p>
 # 🎵 Criwe Music Player
 
 ### A Lightweight, Modern Music Player for Linux
@@ -90,7 +92,7 @@ Criwe est un lecteur de musique léger et moderne pour Linux. Il propose une int
 
 | Home | Music Player |
 |---|---|
-| Add screenshot | Add screenshot |
+| ![](https://github.com/linux-krd/Criwe/blob/main/Screenshot%20From%202026-11-23%2015-32-23.png) | ![](https://github.com/linux-krd/Criwe/blob/main/Screenshot%20From%202026-11-23%2015-30-46.png) |
 
 ---
 
